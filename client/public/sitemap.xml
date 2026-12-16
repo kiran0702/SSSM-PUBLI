@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://your-domain.example with the production domain -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://your-domain.example/</loc></url>
+  <url><loc>https://your-domain.example/about</loc></url>
+  <url><loc>https://your-domain.example/books</loc></url>
+  <url><loc>https://your-domain.example/books/before-space-had-a-name</loc></url>
+  <url><loc>https://your-domain.example/authors</loc></url>
+  <url><loc>https://your-domain.example/authors/pascal-victor-rudolf</loc></url>
+  <url><loc>https://your-domain.example/upcoming</loc></url>
+  <url><loc>https://your-domain.example/contact</loc></url>
+</urlset>
